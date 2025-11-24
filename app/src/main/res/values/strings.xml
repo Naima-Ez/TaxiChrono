@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaxiChrono</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">Chargement…</string>
+
+    <!-- Login -->
+    <string name="login_title">Connexion</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_no_account">Pas de compte ?</string>
+    <string name="login_register">S\'inscrire</string>
+    <string name="login_error">Email ou mot de passe incorrect</string>
+
+    <!-- Register -->
+    <string name="register_title">Inscription</string>
+    <string name="register_firstname">Prénom</string>
+    <string name="register_lastname">Nom</string>
+    <string name="register_taxi_number">Numéro de taxi</string>
+    <string name="register_email">Email</string>
+    <string name="register_password">Mot de passe</string>
+    <string name="register_confirm_password">Confirmer le mot de passe</string>
+    <string name="register_button">Créer un compte</string>
+    <string name="register_has_account">Déjà inscrit ?</string>
+    <string name="register_login">Se connecter</string>
+    <string name="register_error_empty">Tous les champs sont obligatoires</string>
+    <string name="register_error_password">Les mots de passe ne correspondent pas</string>
+    <string name="register_success">Compte créé avec succès</string>
+
+    <!-- Map -->
+    <string name="map_title">Carte</string>
+    <string name="map_start_ride">Démarrer la course</string>
+    <string name="map_stop_trip">Arrêter la course</string>
+    <string name="map_start_trip">Démarrer la course</string>
+    <string name="map_taxi_meter">Compteur Taxi</string>
+    <string name="map_current_location">Position actuelle</string>
+    <string name="map_searching">Recherche de position…</string>
+
+    <!-- Counter -->
+    <string name="counter_title">Compteur</string>
+    <string name="counter_distance">Distance</string>
+    <string name="counter_time">Temps</string>
+    <string name="counter_speed">Vitesse</string>
+    <string name="counter_fare">Tarif</string>
+    <string name="counter_km">km</string>
+    <string name="counter_min">min</string>
+    <string name="counter_kmh">km/h</string>
+    <string name="counter_dh">DH</string>
+    <string name="counter_start">DÉMARRER</string>
+    <string name="counter_stop">ARRÊTER</string>
+    <string name="counter_resume">REPRENDRE</string>
+    <string name="counter_finish">Terminer la course</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil Chauffeur</string>
+    <string name="profile_info">Informations chauffeur</string>
+    <string name="profile_firstname">Prénom</string>
+    <string name="profile_lastname">Nom</string>
+    <string name="profile_age">Âge</string>
+    <string name="profile_license_type">Type de permis</string>
+    <string name="profile_taxi_number">Numéro de taxi</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_photo">Photo du chauffeur</string>
+    <string name="profile_qr_code">QR Code</string>
+    <string name="profile_generate_qr">Générer QR Code</string>
+    <string name="profile_logout">Déconnexion</string>
+    <string name="profile_edit">Modifier</string>
+    <string name="profile_error_empty">Veuillez remplir tous les champs</string>
+
+    <!-- QR Code -->
+    <string name="qr_title">QR Code Chauffeur</string>
+    <string name="qr_error_generation">Erreur lors de la génération du QR Code</string>
+
+    <!-- Navigation -->
+    <string name="nav_map">Carte</string>
+    <string name="nav_counter">Compteur</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Course en cours</string>
+    <string name="notification_channel_desc">Notifications pour les courses actives</string>
+    <string name="notification_title">Course en cours</string>
+    <string name="notification_text">Distance: %1$s km • Temps: %2$s min • Tarif: %3$s DH</string>
+    <string name="notification_finish_title">Course terminée</string>
+    <string name="notification_finish_text">Distance: %1$s km • Durée: %2$s min • Tarif total: %3$s DH</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_rationale">L\'application nécessite l\'accès à votre position pour le compteur de taxi.</string>
+    <string name="permission_notification_rationale">L\'application nécessite l\'autorisation d\'envoyer des notifications.</string>
+    <string name="permission_denied">Permission refusée. Activez-la dans les paramètres.</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Une erreur s\'est produite</string>
+    <string name="error_location">Impossible d\'obtenir la position</string>
+    <string name="error_gps_disabled">Veuillez activer le GPS</string>
+
+    <!-- Tarifs -->
+    <string name="tariff_base">Tarif de base</string>
+    <string name="tariff_per_km">Par kilomètre</string>
+    <string name="tariff_per_min">Par minute</string>
+
+
+
+</resources>
+
+
+
